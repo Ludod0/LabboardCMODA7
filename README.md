@@ -15,7 +15,7 @@ The project aims to provide a reusable hardware platform for FPGA experimentatio
 The PCB has been manufactured, assembled, and tested. Most peripherals are operational, including the four-digit display, DIP switches, and push buttons.
 
 **Known issues:**
-- All eight discrete LEDs are currently non-functional. Incorrect LED polarity during assembly is the suspected cause.
+- Two of the eight discrete LEDs are currently non-functional.
 - Two expansion header signals have unconventional routing assignments that will be corrected in V2.
 
 ## Features
