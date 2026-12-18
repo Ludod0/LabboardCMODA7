@@ -1,4 +1,4 @@
-# Cmod A7 — LabBoard V1
+# Cmod A7 - LabBoard V1
 
 **A custom FPGA expansion PCB designed for the Digilent Cmod A7-35T.**
 
